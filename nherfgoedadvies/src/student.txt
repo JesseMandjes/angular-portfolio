@@ -1,0 +1,5 @@
+Student name: Jesse Mandjes
+Student number: 718028
+Student class: HAITFT1C
+GitHub Repository: https://github.com/JesseMandjes/web-markup-project-718028/
+GitHub Pages URL: https://jessemandjes.github.io/web-markup-project-718028/

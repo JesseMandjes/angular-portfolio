@@ -1,0 +1,293 @@
+.banner {
+  position: relative;
+  background-image: url('../../../assets/img/banner-erfgoed.jpeg');
+  background-size: cover;
+  background-position: center center;
+  background-repeat: no-repeat;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+
+body
+{
+  position: relative;
+  height: 100%;
+}
+
+.container {
+  width: 100%;
+  padding: 0 20px;;
+}
+
+.banner-overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-color: rgba(0, 0, 0, 0.7);
+  z-index: -1;
+}
+
+.banner-overlay::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-color: black;
+  opacity: 0.5;
+}
+
+.banner::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-color: black;
+  opacity: 0.2;
+}
+
+.content {
+  text-align: center;
+  height: 35%;
+}
+
+@media screen and (max-width: 1600px) {
+  .content {
+    height: 50%;
+  }
+}
+
+@media screen and (min-width: 1024px) and (max-width: 1500px) {
+  .content h1  {
+    margin-top: 0.5em!important;
+  }
+}
+
+@media screen and (max-width:1144px) {
+  .content h1 {
+    font-size: 100px !important;
+    height: 4em !important;
+  }
+}
+
+@media screen and (max-width:600px) {
+  .content h1 {
+    font-size: 50px !important;
+  }
+}
+
+.content h1 {
+  font-size: 110px;
+  color: white;
+  position: relative;
+  height: 2em;
+  margin-top: 0.4em;
+  font-family: 'FaktPro-Blond';
+}
+
+.bar {
+  position: relative;
+  border-radius: 14px;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  width: 9%;
+  background-color: #D7B56D;
+  border: 2px solid #D7B56D;
+}
+
+.sub-title {
+  margin-bottom: 10px;
+  padding: 55px 0;
+  font-family: 'FaktPro-Blond';
+}
+
+.information {
+  text-align: center;
+  padding: 56px;
+  font-size: 1.5rem;
+  font-family: 'FaktPro-Blond';
+  margin-bottom: .5rem;
+  font-weight: 500;
+  line-height: 1.2;
+}
+
+.h2-header {
+  margin-bottom: 10px;
+  padding: 55px 0;
+  font-family: 'FaktPro-Blond';
+  font-size: 1.5rem;
+}
+
+.h3-subtext {
+  margin-bottom: 1rem;
+  font-size: 1rem;
+  font-weight: 400;
+  line-height: 1.5;
+  color: #212529;
+  text-align: left;
+  background-color: #fff;
+}
+
+.flex-box {
+  display: flex;
+  width: 100%;
+  flex-flow: wrap;
+}
+
+.left {
+  width: 50%;
+  padding-right: 20px;
+  margin-top: 90px;
+  padding: 6px;
+}
+
+.right {
+  flex-grow: 1;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+  align-items: flex-start;
+  padding: 85px 0 0;
+  width: 50%;
+  min-height: 70vh;
+}
+
+.right-inner {
+  padding: 55px 0;
+}
+
+.dashboard-photo {
+  width: 100%;
+  max-height: 400px;
+  object-fit: cover;
+  height: 80%;
+  margin-top: 55px;
+}
+
+@media screen and (max-width: 1200px) {
+  .dashboard-photo {
+    min-height: 47vh;
+  }
+}
+
+@media screen and (max-width: 786px) {
+  .right {
+    width: auto;
+  }
+}
+
+@media screen and (max-width: 786px) {
+  .left {
+    width: 106%;
+    display: flex;
+    flex-direction: column;
+    text-align: center;
+    align-items: center;
+    flex-flow: column;
+  }
+
+  .left .h3-subtext {
+    text-align: center;
+  }
+}
+
+.wrapper {
+  width: 100%;
+  padding: 30px 0;
+  text-align: center;
+}
+
+.section-header {
+  font-family: 'FaktPro-Blond';
+  font-size: 2.5rem;
+  line-height: 70px;
+  padding-bottom: 30px;
+
+}
+
+.content h2 {
+  font-size: 30px;
+  text-transform: uppercase;
+  margin-bottom: 15px;
+}
+
+.content p {
+  line-height: 1.5;
+}
+
+.main-content {
+  width: 100%;
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  grid-gap: 30px;
+}
+
+@media screen and (max-width: 1400px) {
+  .main-content {
+    display: flex !important;
+    flex-direction: column !important;
+    align-items: center !important;
+  }
+
+  .box {
+    width: 100% !important;
+    margin-bottom: 30px !important;
+  }
+}
+
+.main-content .box {
+  position: relative;
+  cursor: pointer;
+  margin-bottom: 15px;
+  box-shadow: 15px 15px 40px rgba(0, 0, 0, 0.15);
+  height: 410px;
+  width: 37em;
+  overflow: hidden;
+}
+
+.main-content .box::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  right: 0;
+  width: 5px;
+  height: 100%;
+  transition: all 0.3s ease-in-out;
+}
+
+.main-content .box:hover:before {
+  top: 0;
+  right: calc(100% - 5px);
+  z-index: 10;
+}
+
+.main-content .box img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.main-content .box .img-text {
+  position: absolute;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: rgba(255, 255, 255, 0.9);
+  width: 100%;
+  height: 100%;
+  top: 0;
+  right: 100%;
+  transition: all 0.5s ease-in-out;
+}
+
+.main-content .box:hover .img-text {
+  top: 0;
+  right: 0;
+}

@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Contact</title>
+    </head>
+
+    <body>
+        <section class="contact">
+            <main class="content">
+                <h1>Contact</h1>
+                <p>Heeft u vragen, opmerkingen of suggesties? We horen graag van
+                    u! Vul
+                    het onderstaande formulier in en we
+                    zullen zo snel mogelijk reageren. U kunt ook contact met ons
+                    opnemen
+                    via de verstrekte contactgegevens.</p>
+            </main>
+            <section class="container">
+                <section class="contactInfo">
+                    <section class="box">
+                        <section class="icon"><i
+                                class="bi bi-envelope"></i></section>
+                        <section class="text">
+                            <h3>E-mail</h3>
+                            <p>info&#64;nherfgoedadvies.nl</p>
+                        </section>
+                    </section>
+                    <h2 class="txt">Connect met ons</h2>
+                </section>
+                <section class="textbottom">
+                </section>
+                <section class="contactForm">
+                    <form
+                      id="contactForm"
+                      action="https://formspree.io/f/xnqyeoav"
+                      method="POST"
+                      (submit)="handleFormSubmit($event)"
+                    >
+                      <h2>Vragen of opmerkingen?</h2>
+                      <section class="inputBox">
+                        <input type="text" name="name" required>
+                        <span>Naam</span>
+                      </section>
+                      <section class="inputBox">
+                        <input type="email" name="_replyto" required>
+                        <span>E-mail</span>
+                      </section>
+                      <section class="inputBox">
+                        <textarea name="message" required></textarea>
+                        <span>Bericht</span>
+                      </section>
+                      <!-- Honeypot Field -->
+                      <section class="inputBox" style="display:none;">
+                        <input type="text" name="extra_field" id="extraField">
+                      </section>
+                      <section class="inputBox">
+                        <input type="submit" value="Verstuur">
+                      </section>
+                    </form>
+                  </section>
+            </section>
+            <div *ngIf="isPopupVisible" class="message-box">
+                <p>
+                  Deze site is nog onder constructie. Wij zijn als deskundigen maar vaak
+                  wel als vrijwilligers en particulieren gestart en kregen/krijgen zoveel
+                  aanvragen dat we nu gaan kijken of we een stichting gaan vormen of een
+                  bedrijf gaan oprichten. Onze passie ligt bij erfgoed en waar mogelijk
+                  willen we dat behouden, maar als renovatie en restauratie niet meer
+                  mogelijk is, dan is onze uitdaging wat je nog wel kunt doen en
+                  behouden. Kortom, een belangrijke passie die in 2025 nog concreter zal
+                  worden. Blijf ons volgen!
+                </p>
+                <button (click)="closePopup()">Sluiten</button>
+              </div>
+        </section>
+    </body>
+</html>

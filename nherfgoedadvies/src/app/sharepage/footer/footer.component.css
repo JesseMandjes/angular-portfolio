@@ -1,0 +1,91 @@
+.footer {
+  overflow: hidden;
+  background-color: #1D1D26;
+  padding: 20px 10px;
+  margin-top: auto;
+  position: relative;
+}
+
+.footer h1 {
+  font-weight: bold;
+  color: #fff;
+  font-size: 20px;
+}
+
+.footer p {
+  color: #fff;
+  font-size: 12px;
+}
+
+.footer a {
+  color: #fff;
+  text-decoration: none;
+  padding: 0px 10px;
+  font-size: 17px;
+}
+
+.footer a:hover {
+  color: #D7B56D;
+}
+
+.navigation {
+  text-align: right;
+}
+
+.nav-links a {
+  display: inline-block;
+  padding-bottom: 5px;
+}
+
+/* New black section */
+.black-section {
+  position: relative;
+  background-color: #000;
+  text-align: center;
+  padding: 10px 0;
+}
+
+.black-section .copy {
+  color: #fff;
+  font-size: 12px;
+  margin: 0;
+}
+
+@media (max-width: 991px) {
+  .footer {
+    display: flex;
+    justify-content: left;
+    align-items: left;
+    flex-wrap: wrap;
+  }
+
+  .footer h1 {
+    font-size: 16px;
+  }
+
+  .footer p {
+    font-size: 10px;
+  }
+
+  .footer a {
+    font-size: 14px;
+    margin-bottom: 5px;
+    padding: 0px px;
+  }
+
+  .copy {
+    font-size: 10px;
+    text-align: center;
+    margin-top: 5px;
+  }
+
+  .navigation {
+    text-align: center;
+  }
+}
+
+@media (max-width: 1024px) {
+  .navigation {
+    display: none; /* Hide navigation on iPad/iPhone */
+  }
+}

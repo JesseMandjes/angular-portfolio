@@ -1,0 +1,218 @@
+.banner {
+  position: relative;
+  background-image: url('../../../assets/img/wasgebouw.jpeg');
+  background-size: cover;
+  background-position: center center;
+  background-repeat: no-repeat;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  color: white;
+}
+
+.container {
+  width: 100%;
+  padding: 0 20px;
+}
+
+.content h1 {
+  font-size: 110px;
+  color: white;
+  position: relative;
+  height: 2em;
+  margin-top: 0.4em;
+  font-family: 'FaktPro-Blond';
+}
+
+.banner-overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-color: rgba(0, 0, 0, 0.7);
+  z-index: -1;
+}
+
+.banner::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-color: black;
+  opacity: 0.2;
+}
+
+.content {
+  text-align: center;
+  height: 35%;
+}
+
+@media screen and (max-width: 1600px) {
+  .content {
+    height: 50%;
+  }
+}
+
+@media screen and (max-width: 1144px) {
+  .content h1 {
+    font-size: 100px !important;
+    height: 4em !important;
+  }
+}
+
+@media screen and (max-width: 600px) {
+  .content h1 {
+    font-size: 50px !important;
+  }
+}
+
+.bar {
+  position: relative;
+  border-radius: 14px;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  width: 9%;
+  background-color: #D7B56D;
+  border: 2px solid #D7B56D;
+}
+
+.erfgoedbox {
+  padding: 10px 5px;
+  text-align: center; /* Center the images */
+}
+
+.erfgoedbox img {
+  width: 100%;
+  height: auto; /* Maintain aspect ratio */
+  object-fit: cover; /* Ensure the image covers the container */
+  border-radius: 5px;
+}
+
+@media screen and (max-width: 768px) {
+  .erfgoedbox {
+    margin: 0 auto; /* Center the container on small screens */
+  }
+
+  .erfgoedbox img {
+    width: 100%;
+    height: auto; /* Ensure images are responsive */
+  }
+}
+
+.sub-title {
+  margin-bottom: -65px;
+  padding: 55px 0;
+  font-family: 'FaktPro-Blond';
+  font-size: 2.5rem;
+  color: #000;
+}
+
+.sub-title-sources {
+  margin-bottom: 0px;
+  font-family: 'FaktPro-Blond';
+  font-size: 24px;
+  color: #000;
+}
+
+.table-section {
+  overflow-x: auto;  /* Allows horizontal scroll if the table is too wide */
+  margin: 20px 0;    /* Add some space around the table */
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 20px;
+  color: #fff;
+  border-width: 1px;
+}
+
+th,
+td {
+  padding: 10px;
+  text-align: left;
+  border-bottom: 1px solid #ddd;
+  color: #fff;
+  border-width: 1px;
+}
+
+tr:nth-child(even) {
+  background-color: #2B2B37;
+}
+
+tr:nth-child(odd) {
+  background-color: #2B2B37;
+}
+
+/* Responsive table */
+@media screen and (max-width: 767px) {
+  .table-section table,
+  .table-section thead,
+  .table-section tbody,
+  .table-section td,
+  .table-section tr {
+    display: block;
+  }
+
+  .table-section thead tr {
+    position: absolute;
+    top: -9999px;
+    left: -9999px;
+  }
+
+  .table-section tr {
+    margin-bottom: 10px;
+    border-bottom: 1px solid #ddd;
+  }
+
+  .table-section td {
+    border: none;
+    position: relative;
+    padding-left: 50%;
+    text-align: left;
+    white-space: pre-wrap;  /* Prevent text from overflowing */
+  }
+
+  .table-section td:before {
+    position: absolute;
+    top: 10px;
+    left: 10px;
+    width: 45%;
+    padding-right: 10px;
+    white-space: nowrap;
+    color: #ddd;
+    font-weight: bold;
+  }
+
+  .table-section td:nth-of-type(1):before { content: "Bekijk de bronnen"; }
+  .table-section td:nth-of-type(2):before { content: "Gebouwen"; }
+  .table-section td:nth-of-type(3):before { content: "Bouwjaar"; }
+  .table-section td:nth-of-type(4):before { content: "Openingstijden"; }
+}
+
+.centered-list {
+  list-style-type: none; /* Verwijdert de standaard opsommingstekens */
+  padding: 0; /* Verwijdert de standaard padding van de lijst */
+}
+
+/* Hover effect for list items */
+.centered-list li {
+  margin: 10px 0;
+  text-align: center;
+  color: #0d437e;
+  text-decoration: underline;
+  /* Add an underline to the text */
+  text-decoration-color: #0d437e;
+  /* Set the underline color to blue */
+  text-underline-position: under;
+  /* Position the underline under the text */
+}
+
+body {
+  position: relative;
+  height: 100%;
+}
